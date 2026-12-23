@@ -30,3 +30,4 @@ jobs:
         run: |
           echo "Hello, ${{ inputs.name }}"
           echo "Your age is ${{ inputs.age }}"
+          echo "Selected environment: ${{ inputs.environment }}"
