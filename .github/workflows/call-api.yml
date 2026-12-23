@@ -12,4 +12,7 @@ jobs:
 
     steps:
       - name: Call Public API
-        run: curl "$API_URL"
+        run: 'curl --fail --show-error -H "X-User-Name: ${USER_NAME}" "${API_URL}"'    
+        env:
+          API_URL: ${{ secrets.API_URL }}
+          USER_NAME: ${{ secrets.USER_NAME }} 
