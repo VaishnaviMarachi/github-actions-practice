@@ -1,0 +1,15 @@
+name: Call API Workflow
+
+on:
+  workflow_dispatch:
+
+env:
+  API_URL: https://httpbin.org/get
+
+jobs:
+  call-api:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Call Public API
+        run: curl "$API_URL"
