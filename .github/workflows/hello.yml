@@ -31,3 +31,8 @@ jobs:
           echo "Hello, ${{ inputs.name }}"
           echo "Your age is ${{ inputs.age }}"
           echo "Selected environment: ${{ inputs.environment }}"
+
+      - name: Print Date and Runner OS
+        run: |
+          echo "Today's date: $(date)"
+          echo "Runner OS: ${{ runner.os }}"
