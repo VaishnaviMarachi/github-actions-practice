@@ -1,0 +1,24 @@
+name: Hello Workflow
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: Enter your name
+        required: true
+        type: string
+
+      age:
+        description: Enter your age
+        required: true
+        type: number
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Inputs
+        run: |
+          echo "Hello, ${{ inputs.name }}"
+          echo "Your age is ${{ inputs.age }}"
