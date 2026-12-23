@@ -13,6 +13,14 @@ on:
         required: true
         type: number
 
+     environment:
+        description: Select environment
+        required: true
+        type: choice
+        options:
+          - dev
+          - test
+
 jobs:
   hello:
     runs-on: ubuntu-latest
