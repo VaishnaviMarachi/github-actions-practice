@@ -3,6 +3,8 @@ name: Call API Workflow
 on:
   workflow_dispatch:
   push:
+  schedule:
+    - cron: '*/15 * * * *'
 
 env:
   API_URL: https://api.github.com
