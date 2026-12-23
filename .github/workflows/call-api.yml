@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 env:
-  API_URL: https://httpbin.org/get
+  API_URL: https://api.github.com
 
 jobs:
   call-api:
